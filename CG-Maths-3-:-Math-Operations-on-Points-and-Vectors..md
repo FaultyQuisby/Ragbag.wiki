@@ -1,7 +1,7 @@
 # Computer Graphics Maths
 ## Math Operations on Points and Vectors.
 
-WARNING : Cpp can use operator overloading, C cannot !
+> WARNING : Cpp can use operator overloading, C cannot !
 
 ### Elements : 
 
